@@ -9,6 +9,11 @@ Open your terminal in the project folder and run -
 docker-compose up -d --build
 ```
 
+Alternatively, you can run the dockerize.sh script at the root of the project 
+```bash
+./dockerize.sh
+```
+
 **Behind the scenes** 
 
 ```mermaid
